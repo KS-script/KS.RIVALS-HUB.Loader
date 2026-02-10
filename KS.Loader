@@ -1,0 +1,1 @@
+loadstring(game:HttpGet('https://raw.githubusercontent.com/KS-script/KS.Loader-/refs/heads/main/lua.Loader'))()
